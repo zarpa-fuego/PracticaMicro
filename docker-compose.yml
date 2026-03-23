@@ -1,0 +1,8 @@
+services:
+  db:
+    image: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: 123456
+      MYSQL_DATABASE: libreriadb
+    ports:
+      - "3306:3306"
